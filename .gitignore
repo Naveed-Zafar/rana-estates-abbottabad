@@ -1,0 +1,11 @@
+.next
+node_modules
+*.log
+.env*
+!.env.example
+vercel
+.vercel
+dist
+out
+coverage
+rana-estates-preview.png
